@@ -1,0 +1,15 @@
+{
+  "name": "Sparsh Mayur (U4)",
+  "short_name": "Sparsh U4",
+  "description": "Dr. Mayur home visit portal — Wardha visits, queue, fees & follow-ups.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e4f2dc",
+  "theme_color": "#1e8e1e",
+  "icons": [
+    { "src": "./sparshmayur.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./sparshmayur.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
